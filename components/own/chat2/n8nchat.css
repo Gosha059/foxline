@@ -1,0 +1,54 @@
+.chat-scroll::-webkit-scrollbar {
+  width: 6px; /* можешь оставить 20px если хочешь жирный стиль */
+}
+
+/* Дорожка (фон трека) */
+.chat-scroll::-webkit-scrollbar-track {
+  background: transparent; /* или #F3F4F6 */
+  border-radius: 10px;
+  box-shadow: inset 0 0 6px rgba(126, 48, 225, 0.1); /* мягкая фиолетовая тень */
+}
+
+/* Бегунок */
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #cca5ff, #833dd4); /* твой градиент */
+  border-radius: 10px; /* скругление */
+  box-shadow: 0 2px 4px rgba(126, 48, 225, 0.25); /* лёгкий объём */
+}
+
+/* Ховер эффект */
+.chat-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #9c46ff, #5e17c9); /* ярче при наведении */
+}
+
+
+.chat-fade-in {
+  animation: chatFadeIn 0.35s ease-out forwards;
+}
+
+@keyframes chatFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes online-blink {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.2;
+    transform: scale(0.85);
+  }
+}
+
+.online-dot-blink {
+  animation: online-blink 1s ease-in-out infinite;
+}

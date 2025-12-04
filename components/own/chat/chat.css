@@ -1,0 +1,26 @@
+.chat-layout {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #f3f8ff;
+  border-radius: 10px;
+  box-shadow: 0 20px 35px rgba(226, 110, 229, 0.35);
+  
+
+}
+.chat-heading {
+  display: none;
+  background: #f3f8ff;
+}
+.chat-body {
+
+  overflow: scroll;
+
+}
+
+.chat-layout .chat-header {
+
+  color: black; 
+  content:"ew";
+  background-color: white
+}
